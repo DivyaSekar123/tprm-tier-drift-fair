@@ -1,0 +1,38 @@
+{
+  "experiment": "exp3_posture_tradeoff",
+  "v010_naive_false_drift": 12,
+  "v010_naive_fp_rate_pct": 17.14,
+  "balanced_false_drift": 0,
+  "benign_stable_total": 70,
+  "benign_resolution_floor_pct": 1.43,
+  "strategies": [
+    {
+      "strategy": "onboarding_questionnaire_only",
+      "reassessments_triggered": 0,
+      "uncaptured_drift_ale_usd": 55144800.0,
+      "benign_false_reassessments": 0,
+      "analyst_hours": 0.0
+    },
+    {
+      "strategy": "annual_tier1_tier2_only_review",
+      "reassessments_triggered": 24,
+      "uncaptured_drift_ale_usd": 23517000.0,
+      "benign_false_reassessments": 0,
+      "analyst_hours": 192.0
+    },
+    {
+      "strategy": "continuous_fair_drift_gate",
+      "reassessments_triggered": 50,
+      "uncaptured_drift_ale_usd": 0.0,
+      "benign_false_reassessments": 0,
+      "analyst_hours": 400.0
+    },
+    {
+      "strategy": "naive_subprocessor_penalty_v010",
+      "reassessments_triggered": 62,
+      "uncaptured_drift_ale_usd": 0.0,
+      "benign_false_reassessments": 12,
+      "analyst_hours": 496.0
+    }
+  ]
+}

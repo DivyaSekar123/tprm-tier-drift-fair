@@ -1,0 +1,64 @@
+{
+  "experiment": "exp2_fourth_party_concentration",
+  "concentration_warn_pct": 20.0,
+  "top_subprocessor_id": "cloud-alpha",
+  "top_subprocessor_share_pct": 44.17,
+  "subprocessors": [
+    {
+      "subprocessor_id": "cloud-alpha",
+      "linked_vendors": 53,
+      "portfolio_share_pct": 44.17,
+      "combined_ale_usd": 65682900.0,
+      "exceeds_threshold": true
+    },
+    {
+      "subprocessor_id": "id-broker-east",
+      "linked_vendors": 24,
+      "portfolio_share_pct": 20.0,
+      "combined_ale_usd": 15573600.0,
+      "exceeds_threshold": true
+    },
+    {
+      "subprocessor_id": "clearinghouse-x",
+      "linked_vendors": 16,
+      "portfolio_share_pct": 13.33,
+      "combined_ale_usd": 23689800.0,
+      "exceeds_threshold": false
+    },
+    {
+      "subprocessor_id": "pay-rail-prime",
+      "linked_vendors": 12,
+      "portfolio_share_pct": 10.0,
+      "combined_ale_usd": 17955000.0,
+      "exceeds_threshold": false
+    },
+    {
+      "subprocessor_id": "analytics-hub",
+      "linked_vendors": 12,
+      "portfolio_share_pct": 10.0,
+      "combined_ale_usd": 1900800.0,
+      "exceeds_threshold": false
+    },
+    {
+      "subprocessor_id": "sms-relay-2",
+      "linked_vendors": 9,
+      "portfolio_share_pct": 7.5,
+      "combined_ale_usd": 4738500.0,
+      "exceeds_threshold": false
+    },
+    {
+      "subprocessor_id": "archive-vault",
+      "linked_vendors": 8,
+      "portfolio_share_pct": 6.67,
+      "combined_ale_usd": 321750.0,
+      "exceeds_threshold": false
+    },
+    {
+      "subprocessor_id": "cdn-edge-1",
+      "linked_vendors": 8,
+      "portfolio_share_pct": 6.67,
+      "combined_ale_usd": 321750.0,
+      "exceeds_threshold": false
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "experiment": "exp4_attestation_staleness_sweep",
+  "sweep": [
+    {
+      "max_attestation_age_days": 180,
+      "stale_attestations": 80,
+      "mis_tiered_count": 50,
+      "mis_tiered_rate_pct": 41.67,
+      "uncaptured_drift_ale_usd": 61635600.0
+    },
+    {
+      "max_attestation_age_days": 270,
+      "stale_attestations": 56,
+      "mis_tiered_count": 50,
+      "mis_tiered_rate_pct": 41.67,
+      "uncaptured_drift_ale_usd": 61635600.0
+    },
+    {
+      "max_attestation_age_days": 365,
+      "stale_attestations": 40,
+      "mis_tiered_count": 50,
+      "mis_tiered_rate_pct": 41.67,
+      "uncaptured_drift_ale_usd": 55144800.0
+    },
+    {
+      "max_attestation_age_days": 540,
+      "stale_attestations": 0,
+      "mis_tiered_count": 50,
+      "mis_tiered_rate_pct": 41.67,
+      "uncaptured_drift_ale_usd": 45727200.0
+    }
+  ]
+}

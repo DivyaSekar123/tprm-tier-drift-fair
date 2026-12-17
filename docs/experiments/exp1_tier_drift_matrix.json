@@ -1,0 +1,23 @@
+{
+  "experiment": "exp1_tier_drift_matrix",
+  "total_vendors": 120,
+  "mis_tiered_count": 50,
+  "mis_tiered_rate_pct": 41.67,
+  "tier3_to_tier1_jumps": 8,
+  "stale_attestation_count": 40,
+  "total_ale_usd": 88548900.0,
+  "uncaptured_drift_ale_usd": 55144800.0,
+  "uncaptured_ale_share_pct": 62.28,
+  "resolution_floor_pct": 0.83,
+  "drift_matrix": {
+    "T1->T1": 24,
+    "T1->T2": 0,
+    "T1->T3": 0,
+    "T2->T1": 24,
+    "T2->T2": 0,
+    "T2->T3": 24,
+    "T3->T1": 8,
+    "T3->T2": 18,
+    "T3->T3": 22
+  }
+}
