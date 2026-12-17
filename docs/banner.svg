@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="tprm-tier-drift-fair hero banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="55%" stop-color="#131c31"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="50%" stop-color="#fb7185"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="260" rx="16" fill="url(#bgGrad)"/>
+  <rect x="1.5" y="1.5" width="1197" height="257" rx="15" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <!-- Domain motif: Vendor-to-Subprocessor Concentration Graph -->
+  <g transform="translate(880, 34)">
+    <circle cx="145" cy="96" r="34" fill="#4c0519" stroke="#fb7185" stroke-width="2.4"/>
+    <text x="145" y="92" text-anchor="middle" fill="#fda4af" font-family="ui-monospace, monospace" font-size="11" font-weight="700">cloud-alpha</text>
+    <text x="145" y="109" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, monospace" font-size="12" font-weight="700">44.17%</text>
+    <line x1="42" y1="36" x2="116" y2="76" stroke="#64748b" stroke-width="1.8"/>
+    <line x1="42" y1="96" x2="111" y2="96" stroke="#fb7185" stroke-width="2.2"/>
+    <line x1="42" y1="156" x2="116" y2="116" stroke="#64748b" stroke-width="1.8"/>
+    <line x1="248" y1="44" x2="175" y2="78" stroke="#38bdf8" stroke-width="1.8"/>
+    <line x1="248" y1="148" x2="175" y2="114" stroke="#fbbf24" stroke-width="1.8"/>
+    <circle cx="32" cy="36" r="14" fill="#0f172a" stroke="#38bdf8" stroke-width="1.8"/>
+    <text x="32" y="40" text-anchor="middle" fill="#7dd3fc" font-family="monospace" font-size="10">T1</text>
+    <circle cx="32" cy="96" r="14" fill="#4c0519" stroke="#fb7185" stroke-width="2"/>
+    <text x="32" y="100" text-anchor="middle" fill="#fda4af" font-family="monospace" font-size="10">T3!</text>
+    <circle cx="32" cy="156" r="14" fill="#0f172a" stroke="#fbbf24" stroke-width="1.8"/>
+    <text x="32" y="160" text-anchor="middle" fill="#fde68a" font-family="monospace" font-size="10">T2</text>
+    <circle cx="258" cy="44" r="14" fill="#0f172a" stroke="#34d399" stroke-width="1.8"/>
+    <text x="258" y="48" text-anchor="middle" fill="#6ee7b7" font-family="monospace" font-size="10">ALE</text>
+    <circle cx="258" cy="148" r="14" fill="#0f172a" stroke="#a78bfa" stroke-width="1.8"/>
+    <text x="258" y="152" text-anchor="middle" fill="#ddd6fe" font-family="monospace" font-size="10">4th</text>
+  </g>
+  <text x="54" y="88" fill="url(#titleGrad)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.5">tprm-tier-drift-fair</text>
+  <text x="56" y="128" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="500">FAIR-based TPRM tier-drift and 4th-party sub-processor concentration analyzer</text>
+  <text x="56" y="158" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">Onboarding questionnaires capture Day-1 intent. This engine prices runtime FAIR ALE drift and systemic 4th-party blast radius.</text>
+  <g transform="translate(56, 186)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">
+    <rect x="0" y="0" width="266" height="34" rx="8" fill="#4c0519" fill-opacity="0.7" stroke="#fb7185" stroke-width="1.2"/>
+    <text x="14" y="22" fill="#fda4af" font-weight="700">50/120 DRIFT (41.67%) | $55.14M</text>
+    <rect x="280" y="0" width="184" height="34" rx="8" fill="#064e3b" fill-opacity="0.6" stroke="#34d399" stroke-width="1.2"/>
+    <text x="294" y="22" fill="#6ee7b7" font-weight="700">91 TESTS | 98.91% COV</text>
+    <rect x="478" y="0" width="204" height="34" rx="8" fill="#0c4a6e" fill-opacity="0.6" stroke="#38bdf8" stroke-width="1.2"/>
+    <text x="492" y="22" fill="#7dd3fc" font-weight="700">FAIR ALE | SQLITE VIEWS</text>
+  </g>
+</svg>
