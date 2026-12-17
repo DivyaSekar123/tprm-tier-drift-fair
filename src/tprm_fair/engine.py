@@ -9,11 +9,13 @@ from tprm_fair.models import (
     VendorRecord,
 )
 
+REGULATED_CLASSES = {"ePHI", "CDE", "PII"}
+
 
 def evaluate_vendor(
     vendor: VendorRecord,
     policy: FairPolicy,
-    naive_subprocessor_penalty: bool = True,
+    naive_subprocessor_penalty: bool = False,
 ) -> VendorEvaluation:
     tef = policy.base_tef_by_exposure[vendor.exposure_surface]
     loss_mag = policy.loss_magnitude_by_data_usd[vendor.data_class]
@@ -30,11 +32,13 @@ def evaluate_vendor(
         vuln += 0.20
         reasons.append("missing_mfa")
 
-    # v0.1.0 initial bug: flat +0.85 vulnerability/multiplier on any sub-processor regardless
-    # of whether the vendor touches regulated data, inflating benign INTERNAL Tier 3 vendors!
-    if vendor.subprocessors and naive_subprocessor_penalty:
-        vuln += 0.85
-        reasons.append("subprocessor_chain")
+    if vendor.subprocessors:
+        if naive_subprocessor_penalty:
+            vuln += 0.85
+            reasons.append("subprocessor_chain")
+        elif vendor.data_class in REGULATED_CLASSES or vendor.privileged_api_write:
+            vuln += 0.15
+            reasons.append("regulated_subprocessor_chain")
 
     vuln = min(1.0, round(vuln, 4))
     ale_usd = round(tef * vuln * loss_mag, 2)
@@ -67,7 +71,7 @@ def evaluate_vendor(
 def evaluate_portfolio(
     vendors: list[VendorRecord],
     policy: FairPolicy,
-    naive_subprocessor_penalty: bool = True,
+    naive_subprocessor_penalty: bool = False,
 ) -> tuple[list[VendorEvaluation], PortfolioSummary]:
     evals = [
         evaluate_vendor(v, policy, naive_subprocessor_penalty=naive_subprocessor_penalty)
@@ -86,7 +90,6 @@ def evaluate_portfolio(
     benign_fp = sum(1 for e in benign_stable if e.drifted)
     benign_fp_rate = round(100.0 * benign_fp / len(benign_stable), 2) if benign_stable else 0.0
 
-    # Drift matrix
     matrix: dict[str, int] = {}
     for o_t in (1, 2, 3):
         for r_t in (1, 2, 3):
@@ -94,7 +97,6 @@ def evaluate_portfolio(
                 1 for e in evals if e.vendor.onboarding_tier == o_t and e.runtime_tier == r_t
             )
 
-    # Fourth-party concentration
     sub_map: dict[str, list[VendorEvaluation]] = {}
     for ev in evals:
         for sub in ev.vendor.subprocessors:
@@ -135,3 +137,48 @@ def evaluate_portfolio(
         drift_matrix=matrix,
     )
     return evals, summary
+
+
+def compare_tiering_strategies(
+    vendors: list[VendorRecord],
+    policy: FairPolicy,
+) -> list[dict[str, object]]:
+    """Compare 4 TPRM strategies on uncaptured drift ALE vs false-positive reassessments."""
+    evals_bal, sum_bal = evaluate_portfolio(vendors, policy, naive_subprocessor_penalty=False)
+    evals_naive, sum_naive = evaluate_portfolio(vendors, policy, naive_subprocessor_penalty=True)
+    hrs = policy.reassessment_hours_per_vendor
+
+    # Annual Tier 1 & 2 review catches T2->T1 drift but misses all Tier 3 -> Tier 1/2 jumps
+    t3_missed = [e for e in evals_bal if e.drifted and e.vendor.onboarding_tier == 3]
+    t2_caught = [e for e in evals_bal if e.drifted and e.vendor.onboarding_tier == 2]
+
+    return [
+        {
+            "strategy": "onboarding_questionnaire_only",
+            "reassessments_triggered": 0,
+            "uncaptured_drift_ale_usd": sum_bal.uncaptured_drift_ale_usd,
+            "benign_false_reassessments": 0,
+            "analyst_hours": 0.0,
+        },
+        {
+            "strategy": "annual_tier1_tier2_only_review",
+            "reassessments_triggered": len(t2_caught),
+            "uncaptured_drift_ale_usd": round(sum(e.ale_usd for e in t3_missed), 2),
+            "benign_false_reassessments": 0,
+            "analyst_hours": round(len(t2_caught) * hrs, 1),
+        },
+        {
+            "strategy": "continuous_fair_drift_gate",
+            "reassessments_triggered": sum_bal.mis_tiered_count,
+            "uncaptured_drift_ale_usd": 0.0,
+            "benign_false_reassessments": sum_bal.benign_false_drift,
+            "analyst_hours": round(sum_bal.mis_tiered_count * hrs, 1),
+        },
+        {
+            "strategy": "naive_subprocessor_penalty_v010",
+            "reassessments_triggered": sum_naive.mis_tiered_count,
+            "uncaptured_drift_ale_usd": 0.0,
+            "benign_false_reassessments": sum_naive.benign_false_drift,
+            "analyst_hours": round(sum_naive.mis_tiered_count * hrs, 1),
+        },
+    ]
