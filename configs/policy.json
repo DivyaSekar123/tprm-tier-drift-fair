@@ -1,0 +1,29 @@
+{
+  "policy_version": "1.0.0",
+  "rationale": {
+    "tier1_ale_threshold_usd": "Annualized Loss Exposure >= $750k requires Tier 1 critical oversight.",
+    "tier2_ale_threshold_usd": "Annualized Loss Exposure >= $200k requires Tier 2 elevated oversight.",
+    "max_attestation_age_days": "SOC 2 Type II or PCI AoC older than 365d increases FAIR vulnerability.",
+    "concentration_warn_pct": "Sub-processor share >= 20% flags 4th-party systemic concentration.",
+    "reassessment_hours_per_vendor": "Declared TPRM analyst effort assumption for posture comparison."
+  },
+  "strict_mode": false,
+  "max_mis_tiered_rate_pct": 10.0,
+  "tier1_ale_threshold_usd": 750000.0,
+  "tier2_ale_threshold_usd": 200000.0,
+  "max_attestation_age_days": 365,
+  "concentration_warn_pct": 20.0,
+  "reassessment_hours_per_vendor": 8.0,
+  "base_tef_by_exposure": {
+    "internet_facing": 0.45,
+    "vpn_partner": 0.22,
+    "internal_only": 0.08
+  },
+  "loss_magnitude_by_data_usd": {
+    "ePHI": 4200000.0,
+    "CDE": 3600000.0,
+    "PII": 1800000.0,
+    "INTERNAL": 450000.0,
+    "PUBLIC": 80000.0
+  }
+}
