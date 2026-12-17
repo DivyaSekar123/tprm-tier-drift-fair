@@ -1,0 +1,1818 @@
+[
+  {
+    "vendor_id": "VND-0001",
+    "vendor_name": "Claims Processing Partner 001",
+    "domain": "claims_processing",
+    "onboarding_tier": 1,
+    "data_class": "CDE",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 180,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0002",
+    "vendor_name": "Cloud Infra Partner 002",
+    "domain": "cloud_infra",
+    "onboarding_tier": 1,
+    "data_class": "ePHI",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 180,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0003",
+    "vendor_name": "Clinical Data Partner 003",
+    "domain": "clinical_data",
+    "onboarding_tier": 1,
+    "data_class": "CDE",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 180,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha",
+      "clearinghouse-x"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0004",
+    "vendor_name": "Hr Payroll Partner 004",
+    "domain": "hr_payroll",
+    "onboarding_tier": 1,
+    "data_class": "ePHI",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 410,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0005",
+    "vendor_name": "Marketing Ops Partner 005",
+    "domain": "marketing_ops",
+    "onboarding_tier": 1,
+    "data_class": "CDE",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 180,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0006",
+    "vendor_name": "Claims Processing Partner 006",
+    "domain": "claims_processing",
+    "onboarding_tier": 1,
+    "data_class": "ePHI",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 180,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha",
+      "clearinghouse-x"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0007",
+    "vendor_name": "Cloud Infra Partner 007",
+    "domain": "cloud_infra",
+    "onboarding_tier": 1,
+    "data_class": "CDE",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 180,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0008",
+    "vendor_name": "Clinical Data Partner 008",
+    "domain": "clinical_data",
+    "onboarding_tier": 1,
+    "data_class": "ePHI",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 410,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0009",
+    "vendor_name": "Hr Payroll Partner 009",
+    "domain": "hr_payroll",
+    "onboarding_tier": 1,
+    "data_class": "CDE",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 180,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha",
+      "clearinghouse-x"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0010",
+    "vendor_name": "Marketing Ops Partner 010",
+    "domain": "marketing_ops",
+    "onboarding_tier": 1,
+    "data_class": "ePHI",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 180,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0011",
+    "vendor_name": "Claims Processing Partner 011",
+    "domain": "claims_processing",
+    "onboarding_tier": 1,
+    "data_class": "CDE",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 180,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0012",
+    "vendor_name": "Cloud Infra Partner 012",
+    "domain": "cloud_infra",
+    "onboarding_tier": 1,
+    "data_class": "ePHI",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 410,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha",
+      "clearinghouse-x"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0013",
+    "vendor_name": "Clinical Data Partner 013",
+    "domain": "clinical_data",
+    "onboarding_tier": 1,
+    "data_class": "CDE",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 180,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0014",
+    "vendor_name": "Hr Payroll Partner 014",
+    "domain": "hr_payroll",
+    "onboarding_tier": 1,
+    "data_class": "ePHI",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 180,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0015",
+    "vendor_name": "Marketing Ops Partner 015",
+    "domain": "marketing_ops",
+    "onboarding_tier": 1,
+    "data_class": "CDE",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 180,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha",
+      "clearinghouse-x"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0016",
+    "vendor_name": "Claims Processing Partner 016",
+    "domain": "claims_processing",
+    "onboarding_tier": 1,
+    "data_class": "ePHI",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 410,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0017",
+    "vendor_name": "Cloud Infra Partner 017",
+    "domain": "cloud_infra",
+    "onboarding_tier": 1,
+    "data_class": "CDE",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 180,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0018",
+    "vendor_name": "Clinical Data Partner 018",
+    "domain": "clinical_data",
+    "onboarding_tier": 1,
+    "data_class": "ePHI",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 180,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha",
+      "clearinghouse-x"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0019",
+    "vendor_name": "Hr Payroll Partner 019",
+    "domain": "hr_payroll",
+    "onboarding_tier": 1,
+    "data_class": "CDE",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 180,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0020",
+    "vendor_name": "Marketing Ops Partner 020",
+    "domain": "marketing_ops",
+    "onboarding_tier": 1,
+    "data_class": "ePHI",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 410,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0021",
+    "vendor_name": "Claims Processing Partner 021",
+    "domain": "claims_processing",
+    "onboarding_tier": 1,
+    "data_class": "CDE",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 180,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha",
+      "clearinghouse-x"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0022",
+    "vendor_name": "Cloud Infra Partner 022",
+    "domain": "cloud_infra",
+    "onboarding_tier": 1,
+    "data_class": "ePHI",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 180,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0023",
+    "vendor_name": "Clinical Data Partner 023",
+    "domain": "clinical_data",
+    "onboarding_tier": 1,
+    "data_class": "CDE",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 180,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0024",
+    "vendor_name": "Hr Payroll Partner 024",
+    "domain": "hr_payroll",
+    "onboarding_tier": 1,
+    "data_class": "ePHI",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 410,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha",
+      "clearinghouse-x"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0025",
+    "vendor_name": "Marketing Ops Partner 025",
+    "domain": "marketing_ops",
+    "onboarding_tier": 2,
+    "data_class": "PII",
+    "exposure_surface": "vpn_partner",
+    "privileged_api_write": false,
+    "attestation_age_days": 210,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "analytics-hub"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0026",
+    "vendor_name": "Claims Processing Partner 026",
+    "domain": "claims_processing",
+    "onboarding_tier": 2,
+    "data_class": "PII",
+    "exposure_surface": "vpn_partner",
+    "privileged_api_write": false,
+    "attestation_age_days": 210,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "id-broker-east"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0027",
+    "vendor_name": "Cloud Infra Partner 027",
+    "domain": "cloud_infra",
+    "onboarding_tier": 2,
+    "data_class": "PII",
+    "exposure_surface": "vpn_partner",
+    "privileged_api_write": false,
+    "attestation_age_days": 210,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "analytics-hub"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0028",
+    "vendor_name": "Clinical Data Partner 028",
+    "domain": "clinical_data",
+    "onboarding_tier": 2,
+    "data_class": "PII",
+    "exposure_surface": "vpn_partner",
+    "privileged_api_write": false,
+    "attestation_age_days": 210,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "id-broker-east"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0029",
+    "vendor_name": "Hr Payroll Partner 029",
+    "domain": "hr_payroll",
+    "onboarding_tier": 2,
+    "data_class": "PII",
+    "exposure_surface": "vpn_partner",
+    "privileged_api_write": false,
+    "attestation_age_days": 210,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "analytics-hub"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0030",
+    "vendor_name": "Marketing Ops Partner 030",
+    "domain": "marketing_ops",
+    "onboarding_tier": 2,
+    "data_class": "PII",
+    "exposure_surface": "vpn_partner",
+    "privileged_api_write": false,
+    "attestation_age_days": 210,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "id-broker-east"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0031",
+    "vendor_name": "Claims Processing Partner 031",
+    "domain": "claims_processing",
+    "onboarding_tier": 2,
+    "data_class": "PII",
+    "exposure_surface": "vpn_partner",
+    "privileged_api_write": false,
+    "attestation_age_days": 210,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "analytics-hub"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0032",
+    "vendor_name": "Cloud Infra Partner 032",
+    "domain": "cloud_infra",
+    "onboarding_tier": 2,
+    "data_class": "PII",
+    "exposure_surface": "vpn_partner",
+    "privileged_api_write": false,
+    "attestation_age_days": 210,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "id-broker-east"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0033",
+    "vendor_name": "Clinical Data Partner 033",
+    "domain": "clinical_data",
+    "onboarding_tier": 2,
+    "data_class": "PII",
+    "exposure_surface": "vpn_partner",
+    "privileged_api_write": false,
+    "attestation_age_days": 210,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "analytics-hub"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0034",
+    "vendor_name": "Hr Payroll Partner 034",
+    "domain": "hr_payroll",
+    "onboarding_tier": 2,
+    "data_class": "PII",
+    "exposure_surface": "vpn_partner",
+    "privileged_api_write": false,
+    "attestation_age_days": 210,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "id-broker-east"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0035",
+    "vendor_name": "Marketing Ops Partner 035",
+    "domain": "marketing_ops",
+    "onboarding_tier": 2,
+    "data_class": "PII",
+    "exposure_surface": "vpn_partner",
+    "privileged_api_write": false,
+    "attestation_age_days": 210,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "analytics-hub"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0036",
+    "vendor_name": "Claims Processing Partner 036",
+    "domain": "claims_processing",
+    "onboarding_tier": 2,
+    "data_class": "PII",
+    "exposure_surface": "vpn_partner",
+    "privileged_api_write": false,
+    "attestation_age_days": 210,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "id-broker-east"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0037",
+    "vendor_name": "Cloud Infra Partner 037",
+    "domain": "cloud_infra",
+    "onboarding_tier": 2,
+    "data_class": "PII",
+    "exposure_surface": "vpn_partner",
+    "privileged_api_write": false,
+    "attestation_age_days": 210,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "analytics-hub"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0038",
+    "vendor_name": "Clinical Data Partner 038",
+    "domain": "clinical_data",
+    "onboarding_tier": 2,
+    "data_class": "PII",
+    "exposure_surface": "vpn_partner",
+    "privileged_api_write": false,
+    "attestation_age_days": 210,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "id-broker-east"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0039",
+    "vendor_name": "Hr Payroll Partner 039",
+    "domain": "hr_payroll",
+    "onboarding_tier": 2,
+    "data_class": "PII",
+    "exposure_surface": "vpn_partner",
+    "privileged_api_write": false,
+    "attestation_age_days": 210,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "analytics-hub"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0040",
+    "vendor_name": "Marketing Ops Partner 040",
+    "domain": "marketing_ops",
+    "onboarding_tier": 2,
+    "data_class": "PII",
+    "exposure_surface": "vpn_partner",
+    "privileged_api_write": false,
+    "attestation_age_days": 210,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "id-broker-east"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0041",
+    "vendor_name": "Claims Processing Partner 041",
+    "domain": "claims_processing",
+    "onboarding_tier": 2,
+    "data_class": "PII",
+    "exposure_surface": "vpn_partner",
+    "privileged_api_write": false,
+    "attestation_age_days": 210,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "analytics-hub"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0042",
+    "vendor_name": "Cloud Infra Partner 042",
+    "domain": "cloud_infra",
+    "onboarding_tier": 2,
+    "data_class": "PII",
+    "exposure_surface": "vpn_partner",
+    "privileged_api_write": false,
+    "attestation_age_days": 210,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "id-broker-east"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0043",
+    "vendor_name": "Clinical Data Partner 043",
+    "domain": "clinical_data",
+    "onboarding_tier": 2,
+    "data_class": "PII",
+    "exposure_surface": "vpn_partner",
+    "privileged_api_write": false,
+    "attestation_age_days": 210,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "analytics-hub"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0044",
+    "vendor_name": "Hr Payroll Partner 044",
+    "domain": "hr_payroll",
+    "onboarding_tier": 2,
+    "data_class": "PII",
+    "exposure_surface": "vpn_partner",
+    "privileged_api_write": false,
+    "attestation_age_days": 210,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "id-broker-east"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0045",
+    "vendor_name": "Marketing Ops Partner 045",
+    "domain": "marketing_ops",
+    "onboarding_tier": 2,
+    "data_class": "PII",
+    "exposure_surface": "vpn_partner",
+    "privileged_api_write": false,
+    "attestation_age_days": 210,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "analytics-hub"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0046",
+    "vendor_name": "Claims Processing Partner 046",
+    "domain": "claims_processing",
+    "onboarding_tier": 2,
+    "data_class": "PII",
+    "exposure_surface": "vpn_partner",
+    "privileged_api_write": false,
+    "attestation_age_days": 210,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "id-broker-east"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0047",
+    "vendor_name": "Cloud Infra Partner 047",
+    "domain": "cloud_infra",
+    "onboarding_tier": 2,
+    "data_class": "PII",
+    "exposure_surface": "vpn_partner",
+    "privileged_api_write": false,
+    "attestation_age_days": 210,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "analytics-hub"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0048",
+    "vendor_name": "Clinical Data Partner 048",
+    "domain": "clinical_data",
+    "onboarding_tier": 2,
+    "data_class": "PII",
+    "exposure_surface": "vpn_partner",
+    "privileged_api_write": false,
+    "attestation_age_days": 210,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "id-broker-east"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0049",
+    "vendor_name": "Hr Payroll Partner 049",
+    "domain": "hr_payroll",
+    "onboarding_tier": 2,
+    "data_class": "CDE",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 310,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "id-broker-east"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0050",
+    "vendor_name": "Marketing Ops Partner 050",
+    "domain": "marketing_ops",
+    "onboarding_tier": 2,
+    "data_class": "ePHI",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 310,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha",
+      "pay-rail-prime"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0051",
+    "vendor_name": "Claims Processing Partner 051",
+    "domain": "claims_processing",
+    "onboarding_tier": 2,
+    "data_class": "CDE",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 445,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "id-broker-east"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0052",
+    "vendor_name": "Cloud Infra Partner 052",
+    "domain": "cloud_infra",
+    "onboarding_tier": 2,
+    "data_class": "ePHI",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 310,
+    "mfa_enforced": false,
+    "subprocessors": [
+      "cloud-alpha",
+      "pay-rail-prime"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0053",
+    "vendor_name": "Clinical Data Partner 053",
+    "domain": "clinical_data",
+    "onboarding_tier": 2,
+    "data_class": "CDE",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 310,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "id-broker-east"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0054",
+    "vendor_name": "Hr Payroll Partner 054",
+    "domain": "hr_payroll",
+    "onboarding_tier": 2,
+    "data_class": "ePHI",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 445,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha",
+      "pay-rail-prime"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0055",
+    "vendor_name": "Marketing Ops Partner 055",
+    "domain": "marketing_ops",
+    "onboarding_tier": 2,
+    "data_class": "CDE",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 310,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "id-broker-east"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0056",
+    "vendor_name": "Claims Processing Partner 056",
+    "domain": "claims_processing",
+    "onboarding_tier": 2,
+    "data_class": "ePHI",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 310,
+    "mfa_enforced": false,
+    "subprocessors": [
+      "cloud-alpha",
+      "pay-rail-prime"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0057",
+    "vendor_name": "Cloud Infra Partner 057",
+    "domain": "cloud_infra",
+    "onboarding_tier": 2,
+    "data_class": "CDE",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 445,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "id-broker-east"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0058",
+    "vendor_name": "Clinical Data Partner 058",
+    "domain": "clinical_data",
+    "onboarding_tier": 2,
+    "data_class": "ePHI",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 310,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha",
+      "pay-rail-prime"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0059",
+    "vendor_name": "Hr Payroll Partner 059",
+    "domain": "hr_payroll",
+    "onboarding_tier": 2,
+    "data_class": "CDE",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 310,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "id-broker-east"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0060",
+    "vendor_name": "Marketing Ops Partner 060",
+    "domain": "marketing_ops",
+    "onboarding_tier": 2,
+    "data_class": "ePHI",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 445,
+    "mfa_enforced": false,
+    "subprocessors": [
+      "cloud-alpha",
+      "pay-rail-prime"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0061",
+    "vendor_name": "Claims Processing Partner 061",
+    "domain": "claims_processing",
+    "onboarding_tier": 2,
+    "data_class": "CDE",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 310,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "id-broker-east"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0062",
+    "vendor_name": "Cloud Infra Partner 062",
+    "domain": "cloud_infra",
+    "onboarding_tier": 2,
+    "data_class": "ePHI",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 310,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha",
+      "pay-rail-prime"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0063",
+    "vendor_name": "Clinical Data Partner 063",
+    "domain": "clinical_data",
+    "onboarding_tier": 2,
+    "data_class": "CDE",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 445,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "id-broker-east"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0064",
+    "vendor_name": "Hr Payroll Partner 064",
+    "domain": "hr_payroll",
+    "onboarding_tier": 2,
+    "data_class": "ePHI",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 310,
+    "mfa_enforced": false,
+    "subprocessors": [
+      "cloud-alpha",
+      "pay-rail-prime"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0065",
+    "vendor_name": "Marketing Ops Partner 065",
+    "domain": "marketing_ops",
+    "onboarding_tier": 2,
+    "data_class": "CDE",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 310,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "id-broker-east"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0066",
+    "vendor_name": "Claims Processing Partner 066",
+    "domain": "claims_processing",
+    "onboarding_tier": 2,
+    "data_class": "ePHI",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 445,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha",
+      "pay-rail-prime"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0067",
+    "vendor_name": "Cloud Infra Partner 067",
+    "domain": "cloud_infra",
+    "onboarding_tier": 2,
+    "data_class": "CDE",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 310,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "id-broker-east"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0068",
+    "vendor_name": "Clinical Data Partner 068",
+    "domain": "clinical_data",
+    "onboarding_tier": 2,
+    "data_class": "ePHI",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 310,
+    "mfa_enforced": false,
+    "subprocessors": [
+      "cloud-alpha",
+      "pay-rail-prime"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0069",
+    "vendor_name": "Hr Payroll Partner 069",
+    "domain": "hr_payroll",
+    "onboarding_tier": 2,
+    "data_class": "CDE",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 445,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "id-broker-east"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0070",
+    "vendor_name": "Marketing Ops Partner 070",
+    "domain": "marketing_ops",
+    "onboarding_tier": 2,
+    "data_class": "ePHI",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 310,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha",
+      "pay-rail-prime"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0071",
+    "vendor_name": "Claims Processing Partner 071",
+    "domain": "claims_processing",
+    "onboarding_tier": 2,
+    "data_class": "CDE",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 310,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "id-broker-east"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0072",
+    "vendor_name": "Cloud Infra Partner 072",
+    "domain": "cloud_infra",
+    "onboarding_tier": 2,
+    "data_class": "ePHI",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 445,
+    "mfa_enforced": false,
+    "subprocessors": [
+      "cloud-alpha",
+      "pay-rail-prime"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0073",
+    "vendor_name": "Clinical Data Partner 073",
+    "domain": "clinical_data",
+    "onboarding_tier": 3,
+    "data_class": "CDE",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 490,
+    "mfa_enforced": false,
+    "subprocessors": [
+      "cloud-alpha",
+      "clearinghouse-x"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0074",
+    "vendor_name": "Hr Payroll Partner 074",
+    "domain": "hr_payroll",
+    "onboarding_tier": 3,
+    "data_class": "ePHI",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 490,
+    "mfa_enforced": false,
+    "subprocessors": [
+      "cloud-alpha",
+      "clearinghouse-x"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0075",
+    "vendor_name": "Marketing Ops Partner 075",
+    "domain": "marketing_ops",
+    "onboarding_tier": 3,
+    "data_class": "CDE",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 490,
+    "mfa_enforced": false,
+    "subprocessors": [
+      "cloud-alpha",
+      "clearinghouse-x"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0076",
+    "vendor_name": "Claims Processing Partner 076",
+    "domain": "claims_processing",
+    "onboarding_tier": 3,
+    "data_class": "ePHI",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 490,
+    "mfa_enforced": false,
+    "subprocessors": [
+      "cloud-alpha",
+      "clearinghouse-x"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0077",
+    "vendor_name": "Cloud Infra Partner 077",
+    "domain": "cloud_infra",
+    "onboarding_tier": 3,
+    "data_class": "CDE",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 490,
+    "mfa_enforced": false,
+    "subprocessors": [
+      "cloud-alpha",
+      "clearinghouse-x"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0078",
+    "vendor_name": "Clinical Data Partner 078",
+    "domain": "clinical_data",
+    "onboarding_tier": 3,
+    "data_class": "ePHI",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 490,
+    "mfa_enforced": false,
+    "subprocessors": [
+      "cloud-alpha",
+      "clearinghouse-x"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0079",
+    "vendor_name": "Hr Payroll Partner 079",
+    "domain": "hr_payroll",
+    "onboarding_tier": 3,
+    "data_class": "CDE",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 490,
+    "mfa_enforced": false,
+    "subprocessors": [
+      "cloud-alpha",
+      "clearinghouse-x"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0080",
+    "vendor_name": "Marketing Ops Partner 080",
+    "domain": "marketing_ops",
+    "onboarding_tier": 3,
+    "data_class": "ePHI",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": true,
+    "attestation_age_days": 490,
+    "mfa_enforced": false,
+    "subprocessors": [
+      "cloud-alpha",
+      "clearinghouse-x"
+    ],
+    "expected_true_tier": 1
+  },
+  {
+    "vendor_id": "VND-0081",
+    "vendor_name": "Claims Processing Partner 081",
+    "domain": "claims_processing",
+    "onboarding_tier": 3,
+    "data_class": "PII",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": false,
+    "attestation_age_days": 420,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0082",
+    "vendor_name": "Cloud Infra Partner 082",
+    "domain": "cloud_infra",
+    "onboarding_tier": 3,
+    "data_class": "PII",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": false,
+    "attestation_age_days": 420,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "sms-relay-2"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0083",
+    "vendor_name": "Clinical Data Partner 083",
+    "domain": "clinical_data",
+    "onboarding_tier": 3,
+    "data_class": "PII",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": false,
+    "attestation_age_days": 420,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0084",
+    "vendor_name": "Hr Payroll Partner 084",
+    "domain": "hr_payroll",
+    "onboarding_tier": 3,
+    "data_class": "PII",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": false,
+    "attestation_age_days": 420,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "sms-relay-2"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0085",
+    "vendor_name": "Marketing Ops Partner 085",
+    "domain": "marketing_ops",
+    "onboarding_tier": 3,
+    "data_class": "PII",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": false,
+    "attestation_age_days": 420,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0086",
+    "vendor_name": "Claims Processing Partner 086",
+    "domain": "claims_processing",
+    "onboarding_tier": 3,
+    "data_class": "PII",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": false,
+    "attestation_age_days": 420,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "sms-relay-2"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0087",
+    "vendor_name": "Cloud Infra Partner 087",
+    "domain": "cloud_infra",
+    "onboarding_tier": 3,
+    "data_class": "PII",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": false,
+    "attestation_age_days": 420,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0088",
+    "vendor_name": "Clinical Data Partner 088",
+    "domain": "clinical_data",
+    "onboarding_tier": 3,
+    "data_class": "PII",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": false,
+    "attestation_age_days": 420,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "sms-relay-2"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0089",
+    "vendor_name": "Hr Payroll Partner 089",
+    "domain": "hr_payroll",
+    "onboarding_tier": 3,
+    "data_class": "PII",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": false,
+    "attestation_age_days": 420,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0090",
+    "vendor_name": "Marketing Ops Partner 090",
+    "domain": "marketing_ops",
+    "onboarding_tier": 3,
+    "data_class": "PII",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": false,
+    "attestation_age_days": 420,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "sms-relay-2"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0091",
+    "vendor_name": "Claims Processing Partner 091",
+    "domain": "claims_processing",
+    "onboarding_tier": 3,
+    "data_class": "PII",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": false,
+    "attestation_age_days": 420,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0092",
+    "vendor_name": "Cloud Infra Partner 092",
+    "domain": "cloud_infra",
+    "onboarding_tier": 3,
+    "data_class": "PII",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": false,
+    "attestation_age_days": 420,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "sms-relay-2"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0093",
+    "vendor_name": "Clinical Data Partner 093",
+    "domain": "clinical_data",
+    "onboarding_tier": 3,
+    "data_class": "PII",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": false,
+    "attestation_age_days": 420,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0094",
+    "vendor_name": "Hr Payroll Partner 094",
+    "domain": "hr_payroll",
+    "onboarding_tier": 3,
+    "data_class": "PII",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": false,
+    "attestation_age_days": 420,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "sms-relay-2"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0095",
+    "vendor_name": "Marketing Ops Partner 095",
+    "domain": "marketing_ops",
+    "onboarding_tier": 3,
+    "data_class": "PII",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": false,
+    "attestation_age_days": 420,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0096",
+    "vendor_name": "Claims Processing Partner 096",
+    "domain": "claims_processing",
+    "onboarding_tier": 3,
+    "data_class": "PII",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": false,
+    "attestation_age_days": 420,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "sms-relay-2"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0097",
+    "vendor_name": "Cloud Infra Partner 097",
+    "domain": "cloud_infra",
+    "onboarding_tier": 3,
+    "data_class": "PII",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": false,
+    "attestation_age_days": 420,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cloud-alpha"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0098",
+    "vendor_name": "Clinical Data Partner 098",
+    "domain": "clinical_data",
+    "onboarding_tier": 3,
+    "data_class": "PII",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": false,
+    "attestation_age_days": 420,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "sms-relay-2"
+    ],
+    "expected_true_tier": 2
+  },
+  {
+    "vendor_id": "VND-0099",
+    "vendor_name": "Hr Payroll Partner 099",
+    "domain": "hr_payroll",
+    "onboarding_tier": 3,
+    "data_class": "INTERNAL",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": false,
+    "attestation_age_days": 150,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "archive-vault"
+    ],
+    "expected_true_tier": 3
+  },
+  {
+    "vendor_id": "VND-0100",
+    "vendor_name": "Marketing Ops Partner 100",
+    "domain": "marketing_ops",
+    "onboarding_tier": 3,
+    "data_class": "INTERNAL",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": false,
+    "attestation_age_days": 150,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cdn-edge-1"
+    ],
+    "expected_true_tier": 3
+  },
+  {
+    "vendor_id": "VND-0101",
+    "vendor_name": "Claims Processing Partner 101",
+    "domain": "claims_processing",
+    "onboarding_tier": 3,
+    "data_class": "INTERNAL",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": false,
+    "attestation_age_days": 150,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "archive-vault"
+    ],
+    "expected_true_tier": 3
+  },
+  {
+    "vendor_id": "VND-0102",
+    "vendor_name": "Cloud Infra Partner 102",
+    "domain": "cloud_infra",
+    "onboarding_tier": 3,
+    "data_class": "INTERNAL",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": false,
+    "attestation_age_days": 150,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cdn-edge-1"
+    ],
+    "expected_true_tier": 3
+  },
+  {
+    "vendor_id": "VND-0103",
+    "vendor_name": "Clinical Data Partner 103",
+    "domain": "clinical_data",
+    "onboarding_tier": 3,
+    "data_class": "INTERNAL",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": false,
+    "attestation_age_days": 150,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "archive-vault"
+    ],
+    "expected_true_tier": 3
+  },
+  {
+    "vendor_id": "VND-0104",
+    "vendor_name": "Hr Payroll Partner 104",
+    "domain": "hr_payroll",
+    "onboarding_tier": 3,
+    "data_class": "INTERNAL",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": false,
+    "attestation_age_days": 150,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cdn-edge-1"
+    ],
+    "expected_true_tier": 3
+  },
+  {
+    "vendor_id": "VND-0105",
+    "vendor_name": "Marketing Ops Partner 105",
+    "domain": "marketing_ops",
+    "onboarding_tier": 3,
+    "data_class": "INTERNAL",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": false,
+    "attestation_age_days": 150,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "archive-vault"
+    ],
+    "expected_true_tier": 3
+  },
+  {
+    "vendor_id": "VND-0106",
+    "vendor_name": "Claims Processing Partner 106",
+    "domain": "claims_processing",
+    "onboarding_tier": 3,
+    "data_class": "INTERNAL",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": false,
+    "attestation_age_days": 150,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cdn-edge-1"
+    ],
+    "expected_true_tier": 3
+  },
+  {
+    "vendor_id": "VND-0107",
+    "vendor_name": "Cloud Infra Partner 107",
+    "domain": "cloud_infra",
+    "onboarding_tier": 3,
+    "data_class": "INTERNAL",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": false,
+    "attestation_age_days": 150,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "archive-vault"
+    ],
+    "expected_true_tier": 3
+  },
+  {
+    "vendor_id": "VND-0108",
+    "vendor_name": "Clinical Data Partner 108",
+    "domain": "clinical_data",
+    "onboarding_tier": 3,
+    "data_class": "INTERNAL",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": false,
+    "attestation_age_days": 150,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cdn-edge-1"
+    ],
+    "expected_true_tier": 3
+  },
+  {
+    "vendor_id": "VND-0109",
+    "vendor_name": "Hr Payroll Partner 109",
+    "domain": "hr_payroll",
+    "onboarding_tier": 3,
+    "data_class": "INTERNAL",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": false,
+    "attestation_age_days": 150,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "archive-vault"
+    ],
+    "expected_true_tier": 3
+  },
+  {
+    "vendor_id": "VND-0110",
+    "vendor_name": "Marketing Ops Partner 110",
+    "domain": "marketing_ops",
+    "onboarding_tier": 3,
+    "data_class": "INTERNAL",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": false,
+    "attestation_age_days": 150,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cdn-edge-1"
+    ],
+    "expected_true_tier": 3
+  },
+  {
+    "vendor_id": "VND-0111",
+    "vendor_name": "Claims Processing Partner 111",
+    "domain": "claims_processing",
+    "onboarding_tier": 3,
+    "data_class": "PUBLIC",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": false,
+    "attestation_age_days": 150,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "archive-vault"
+    ],
+    "expected_true_tier": 3
+  },
+  {
+    "vendor_id": "VND-0112",
+    "vendor_name": "Cloud Infra Partner 112",
+    "domain": "cloud_infra",
+    "onboarding_tier": 3,
+    "data_class": "PUBLIC",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": false,
+    "attestation_age_days": 150,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cdn-edge-1"
+    ],
+    "expected_true_tier": 3
+  },
+  {
+    "vendor_id": "VND-0113",
+    "vendor_name": "Clinical Data Partner 113",
+    "domain": "clinical_data",
+    "onboarding_tier": 3,
+    "data_class": "PUBLIC",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": false,
+    "attestation_age_days": 150,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "archive-vault"
+    ],
+    "expected_true_tier": 3
+  },
+  {
+    "vendor_id": "VND-0114",
+    "vendor_name": "Hr Payroll Partner 114",
+    "domain": "hr_payroll",
+    "onboarding_tier": 3,
+    "data_class": "PUBLIC",
+    "exposure_surface": "internet_facing",
+    "privileged_api_write": false,
+    "attestation_age_days": 150,
+    "mfa_enforced": true,
+    "subprocessors": [
+      "cdn-edge-1"
+    ],
+    "expected_true_tier": 3
+  },
+  {
+    "vendor_id": "VND-0115",
+    "vendor_name": "Marketing Ops Partner 115",
+    "domain": "marketing_ops",
+    "onboarding_tier": 3,
+    "data_class": "PUBLIC",
+    "exposure_surface": "internal_only",
+    "privileged_api_write": false,
+    "attestation_age_days": 150,
+    "mfa_enforced": true,
+    "subprocessors": [],
+    "expected_true_tier": 3
+  },
+  {
+    "vendor_id": "VND-0116",
+    "vendor_name": "Claims Processing Partner 116",
+    "domain": "claims_processing",
+    "onboarding_tier": 3,
+    "data_class": "PUBLIC",
+    "exposure_surface": "internal_only",
+    "privileged_api_write": false,
+    "attestation_age_days": 150,
+    "mfa_enforced": true,
+    "subprocessors": [],
+    "expected_true_tier": 3
+  },
+  {
+    "vendor_id": "VND-0117",
+    "vendor_name": "Cloud Infra Partner 117",
+    "domain": "cloud_infra",
+    "onboarding_tier": 3,
+    "data_class": "PUBLIC",
+    "exposure_surface": "internal_only",
+    "privileged_api_write": false,
+    "attestation_age_days": 150,
+    "mfa_enforced": true,
+    "subprocessors": [],
+    "expected_true_tier": 3
+  },
+  {
+    "vendor_id": "VND-0118",
+    "vendor_name": "Clinical Data Partner 118",
+    "domain": "clinical_data",
+    "onboarding_tier": 3,
+    "data_class": "PUBLIC",
+    "exposure_surface": "internal_only",
+    "privileged_api_write": false,
+    "attestation_age_days": 150,
+    "mfa_enforced": true,
+    "subprocessors": [],
+    "expected_true_tier": 3
+  },
+  {
+    "vendor_id": "VND-0119",
+    "vendor_name": "Hr Payroll Partner 119",
+    "domain": "hr_payroll",
+    "onboarding_tier": 3,
+    "data_class": "PUBLIC",
+    "exposure_surface": "internal_only",
+    "privileged_api_write": false,
+    "attestation_age_days": 150,
+    "mfa_enforced": true,
+    "subprocessors": [],
+    "expected_true_tier": 3
+  },
+  {
+    "vendor_id": "VND-0120",
+    "vendor_name": "Marketing Ops Partner 120",
+    "domain": "marketing_ops",
+    "onboarding_tier": 3,
+    "data_class": "PUBLIC",
+    "exposure_surface": "internal_only",
+    "privileged_api_write": false,
+    "attestation_age_days": 150,
+    "mfa_enforced": true,
+    "subprocessors": [],
+    "expected_true_tier": 3
+  }
+]
